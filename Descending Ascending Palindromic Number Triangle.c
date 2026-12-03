@@ -23,11 +23,11 @@ int main() {
     scanf("%d", &n);
 
     for (int i = 1; i <= n; i++) {
-        // Print numbers from i down to 1
+        
         for (int j = i; j >= 1; j--) {
             printf("%d", j);
         }
-        // Print numbers from 2 up to i
+        
         for (int j = 2; j <= i; j++) {
             printf("%d", j);
         }
