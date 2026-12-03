@@ -1,4 +1,4 @@
-/*Frequency of Each Element bookmark_border
+/*Frequency of Each Element
 Write a C program that reads N integers into an array and prints how many times each distinct element occurs. Print the elements in the order of their first appearance in the array.
 
 Input Format
